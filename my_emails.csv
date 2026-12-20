@@ -1,0 +1,11 @@
+id,subject,body,attachment
+S01,Meeting Reminder,Our team meeting is scheduled for tomorrow at 10 AM.,
+S02,Assignment Update,Please check the updated assignment details with your team.,
+S03,Welcome Message,Welcome to our monthly newsletter. Have a great day!,
+S04,Project Report,The project report is ready for your review.,
+S05,Class Schedule,Your next class will begin on Monday morning.,
+S06,Account Blocked,Your account is suspended. Enter your password immediately.,
+S07,Congratulations,You won a prize! Claim your cashback at http://bit.ly/claim,
+S08,Payment Warning,Send your OTP within 24 hours to avoid account suspension.,
+S09,Important Document,Open the attached invoice.exe immediately.,invoice.exe
+S10,Bank Verification,Verify your bank account using http://198.51.100.7/login today.,

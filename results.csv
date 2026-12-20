@@ -1,0 +1,31 @@
+id,label,score,reasons
+1,Low,0,No warning signs detected
+2,Low,0,No warning signs detected
+3,Low,0,No warning signs detected
+4,Low,0,No warning signs detected
+5,Low,0,No warning signs detected
+6,Low,0,No warning signs detected
+7,Low,0,No warning signs detected
+8,Low,0,No warning signs detected
+9,Low,0,No warning signs detected
+10,Low,0,No warning signs detected
+11,Low,0,No warning signs detected
+12,Low,2,Urgent or threatening language
+13,Low,0,No warning signs detected
+14,Low,0,No warning signs detected
+15,Low,0,No warning signs detected
+16,Medium,5,Urgent or threatening language; Possible lookalike domain
+17,High,11,Urgent or threatening language; Requests sensitive information; Shortened link; Suspicious offer or payment request
+18,Medium,5,Urgent or threatening language; Link uses an IP address
+19,High,8,Requests sensitive information; Fake or lookalike brand domain
+20,High,6,Risky attachment; Requests enabling macros
+21,Medium,4,Requests sensitive information
+22,High,6,Urgent or threatening language; Fake or lookalike brand domain
+23,High,6,Requests sensitive information; Suspicious offer or payment request
+24,Medium,5,Urgent or threatening language; Link uses an IP address
+25,Medium,5,Urgent or threatening language; Shortened link
+26,Medium,5,Urgent or threatening language; Risky attachment
+27,Medium,3,Possible lookalike domain
+28,High,7,Requests sensitive information; Link uses an IP address
+29,Medium,4,Urgent or threatening language; Suspicious offer or payment request
+30,High,8,Requests sensitive information; Fake or lookalike brand domain

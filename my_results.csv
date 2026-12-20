@@ -1,0 +1,11 @@
+id,label,score,reasons
+S01,Low,0,No warning signs detected
+S02,Low,0,No warning signs detected
+S03,Low,0,No warning signs detected
+S04,Low,0,No warning signs detected
+S05,Low,0,No warning signs detected
+S06,High,6,Urgent or threatening language; Requests sensitive information
+S07,Medium,5,Shortened link; Suspicious offer or payment request
+S08,High,6,Urgent or threatening language; Requests sensitive information
+S09,Medium,5,Urgent or threatening language; Risky attachment
+S10,Medium,5,Urgent or threatening language; Link uses an IP address
